@@ -1,5 +1,3 @@
-# Switching Views
-
 In the update method of the view you are working in, return the index of the view you want to switch to.
 
 __Example:__ Board.java which extends View
